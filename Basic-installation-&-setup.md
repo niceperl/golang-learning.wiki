@@ -30,7 +30,7 @@ goenv install 1.21.5   # Download & install a concrete go version (1.21.5)
 goenv install --list   # List all remote go versions available (also -l)
 goenv uninstall 1.6.3  # Remove this version
 goenv local 1.20.12    # Set a local (this folder) go version instead the global one
-goenv rehash           # Run this command after you install a new version of Go, or install a package that provides binaries.
+goenv rehash           # Run this after install a new version of Go, or a package that provides binaries.
 ```
 
 # VSCODE
