@@ -38,3 +38,4 @@ goenv rehash           # Run this after install a new version of Go, or a packag
 - [Go Plugin](https://github.com/golang/vscode-go)
 - Open any directory or workspace containing Go code to automatically activate the extension. The [Go status bar](https://github.com/golang/vscode-go/wiki/ui) appears in the bottom left corner of the window and displays your Go version.
 - Install [gopls](https://pkg.go.dev/golang.org/x/tools/gopls): `go install -v golang.org/x/tools/gopls@latest` 
+- Install [delve](https://github.com/go-delve/delve/tree/master), a debugger for go: `go install github.com/go-delve/delve/cmd/dlv@latest`
