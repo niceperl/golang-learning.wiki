@@ -1,8 +1,9 @@
-**Go Version Management**: [goenv](https://github.com/go-nv/goenv)
+# GOENV
 
-**goenv** aims to be as simple as possible and follow the already established successful version management model of [pyenv](https://github.com/yyuu/pyenv) and [rbenv](https://github.com/rbenv/rbenv).
+Go Version Management [goenv](https://github.com/go-nv/goenv) aims to be as simple as possible and follow the already established successful version management model of [pyenv](https://github.com/yyuu/pyenv) and [rbenv](https://github.com/rbenv/rbenv).
 
-Links
+## Highlight topics:
+
 1. [Installation](https://github.com/go-nv/goenv/blob/master/INSTALL.md)
 
 ``` bash
@@ -30,5 +31,10 @@ goenv install --list   # List all remote go versions available (also -l)
 goenv uninstall 1.6.3  # Remove this version
 goenv local 1.20.12    # Set a local (this folder) go version instead the global one
 
-
 ```
+
+# VSCODE
+
+- [Go Plugin](https://github.com/golang/vscode-go)
+- Open any directory or workspace containing Go code to automatically activate the extension. The [Go status bar](https://github.com/golang/vscode-go/wiki/ui) appears in the bottom left corner of the window and displays your Go version.
+
