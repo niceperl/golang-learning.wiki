@@ -21,14 +21,14 @@ cd ~/.goenv && git fetch --all && git pull
 
 ``` bash
 goenv help             # List all available commands
-goenv global 1.5.4     # Set global version of go
+goenv global 1.21.5    # Set global version of go
 goenv version          # Show current selected go
 goenv versions         # Show all available (local installed) versions go
 goenv --version        # Show goenv version
-goenv install 1.11.1   # Download & install a concrete go version
+goenv install 1.21.5   # Download & install a concrete go version (1.21.5)
 goenv install --list   # List all remote go versions available (also -l)
 goenv uninstall 1.6.3  # Remove this version
-goenv local 1.5.4      # Set a local (this folder) go version instead the global one
+goenv local 1.20.12    # Set a local (this folder) go version instead the global one
 
 
 ```
