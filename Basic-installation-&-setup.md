@@ -1,1 +1,34 @@
-hi
+**Go Version Management**: [goenv](https://github.com/go-nv/goenv)
+
+**goenv** aims to be as simple as possible and follow the already established successful version management model of [pyenv](https://github.com/yyuu/pyenv) and [rbenv](https://github.com/rbenv/rbenv).
+
+Links
+1. [Installation](https://github.com/go-nv/goenv/blob/master/INSTALL.md)
+
+``` bash
+git clone https://github.com/go-nv/goenv.git ~/.goenv
+echo 'export GOENV_ROOT="$HOME/.goenv"' >> ~/.bashrc
+echo 'export PATH="$GOENV_ROOT/bin:$PATH"' >> ~/.bashrc
+echo 'eval "$(goenv init -)"' >> ~/.bashrc
+```
+
+2. [Upgrading goenv](https://github.com/go-nv/goenv/blob/master/INSTALL.md#upgrading)
+
+``` bash
+cd ~/.goenv && git fetch --all && git pull
+```
+3. [Command reference](https://github.com/go-nv/goenv/blob/master/COMMANDS.md)
+
+``` bash
+goenv help             # List all available commands
+goenv global 1.5.4     # Set global version of go
+goenv version          # Show current selected go
+goenv versions         # Show all available (local installed) versions go
+goenv --version        # Show goenv version
+goenv install 1.11.1   # Download & install a concrete go version
+goenv install --list   # List all remote go versions available (also -l)
+goenv uninstall 1.6.3  # Remove this version
+goenv local 1.5.4      # Set a local (this folder) go version instead the global one
+
+
+```
