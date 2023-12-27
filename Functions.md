@@ -32,6 +32,29 @@ func addTo(base int, vals ...int) []int {
 ```
 * Go allows for multiple return values (without parentheses): `return num / denom, num % denom, nil`
 * By convention, (if required) the `error` is always the last (or only) value returned from a function. If the function completes successfully, you return `nil` for the error’s value. 
+* Go also allows you to specify names for your return values
+``` go
+func divAndRemainder(num, denom int) (result int, remainder int, err error) {
+    if denom == 0 {
+        err = errors.New("cannot divide by zero")
+        return result, remainder, err
+    }
+    result, remainder = num/denom, num%denom
+    return result, remainder, err
+}
+```
+* functions in Go are values. The type of a function is built out of the keyword func and the types of the parameters and return values. This combination is called the signature of the function. Any function that has the exact same number and types of parameters and return values meets the type signature. You can declare a function variable:
+``` go
+var myFuncVariable func(string) int
+```
+* The default zero value for a function variable is `nil`
+* Just like you can use the type keyword to define a struct, you can use it to define a function type:
+``` go
+type opFuncType func(int,int) int
+var opMap = map[string]opFuncType {
+    // same as before
+}
+```
 
 
 
